@@ -1,0 +1,11 @@
+HTML (Hypertext Markup Language) - это код, который используется для структурирования и отображения веб-страницы и её контента.
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Мой сайт</title>
+  </head>
+  <body>
+    <img src="images/gg-icon.png" alt="Фото" />
+  </body>
+</html>
