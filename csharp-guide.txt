@@ -1,0 +1,2 @@
+Основы С#
+Console.WriteLine("Hello, World!");
